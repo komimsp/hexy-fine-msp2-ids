@@ -1,0 +1,70 @@
+{
+  "created": "2026-05-11T12:12:10",
+  "id": "19969",
+  "modified": "0001-01-01T00:00:00",
+  "tags": [
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "152",
+      "lookUpId": "tag_backgrounds",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_BACKGROUNDS",
+          "type": "label"
+        },
+        {
+          "key": "backgrounds",
+          "type": "graphics"
+        }
+      ],
+      "type": "category.artbooks"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "733",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_BACKGROUND_SPORT",
+          "type": "label"
+        },
+        {
+          "key": "backgrounds",
+          "type": "graphics"
+        }
+      ],
+      "type": "subcategory.artbooks.152"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "1024",
+      "lookUpId": "TAG_ALL_STAR_2026",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_ALL_STAR_2026",
+          "type": "label"
+        },
+        {
+          "type": "graphics"
+        }
+      ],
+      "type": "collection.theme"
+    }
+  ],
+  "additionalData": {
+    "NebulaData": {
+      "Snapshot": "msp2_alls_2026_bg_lsz_preview"
+    },
+    "MSP2Data": {
+      "Type": "Asset",
+      "Vector": "False",
+      "GradientType": "",
+      "Tiled": "False"
+    }
+  },
+  "graphicsResourceIdentifier": "msp2_alls_2026_bg_lsz",
+  "lookUpId": "0620a0f7-1347-4d6b-9682-8cea92e11c6c",
+  "nameResourceIdentifier": "All Star"
+}

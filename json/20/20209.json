@@ -1,0 +1,66 @@
+{
+  "created": "2026-06-09T09:35:29",
+  "id": "20209",
+  "modified": "0001-01-01T00:00:00",
+  "tags": [
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "63",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_EMOTES",
+          "type": "label"
+        },
+        {
+          "key": "emotes",
+          "type": "graphics"
+        }
+      ],
+      "type": "category.animation"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "264",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_EMOTES_SPECIAL",
+          "type": "label"
+        },
+        {
+          "key": "emotes",
+          "type": "graphics"
+        }
+      ],
+      "type": "subcategory.animation.63"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "1031",
+      "lookUpId": "TAG_PASTEL_OUT_LOUD_2026",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_PASTEL_OUT_LOUD_2026",
+          "type": "label"
+        },
+        {
+          "type": "graphics"
+        }
+      ],
+      "type": "collection.theme"
+    }
+  ],
+  "additionalData": {
+    "NebulaData": {
+      "Snapshot": "emote_pastel_2026_6_7_dg_preview"
+    },
+    "MSP2Data": {
+      "Loop": "true"
+    }
+  },
+  "graphicsResourceIdentifier": "emote_pastel_2026_6_7_dg_asset?emote_pastel_2026_6_7_dg",
+  "lookUpId": "emote_pastel_2026_6_7_dg",
+  "nameResourceIdentifier": "67"
+}

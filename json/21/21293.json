@@ -1,0 +1,66 @@
+{
+  "created": "2026-11-05T10:15:45",
+  "id": "21293",
+  "modified": "0001-01-01T00:00:00",
+  "tags": [
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "63",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_EMOTES",
+          "type": "label"
+        },
+        {
+          "key": "emotes",
+          "type": "graphics"
+        }
+      ],
+      "type": "category.animation"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "258",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_EMOTES_SITTING",
+          "type": "label"
+        },
+        {
+          "key": "emotes",
+          "type": "graphics"
+        }
+      ],
+      "type": "subcategory.animation.63"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "1080",
+      "lookUpId": "TAG_SNOWY_PAWS_2026",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_SNOWY_PAWS_2026",
+          "type": "label"
+        },
+        {
+          "type": "graphics"
+        }
+      ],
+      "type": "collection.theme"
+    }
+  ],
+  "additionalData": {
+    "NebulaData": {
+      "Snapshot": "emote_snowy_2026_catplayanim_lsz_preview"
+    },
+    "MSP2Data": {
+      "Loop": "true"
+    }
+  },
+  "graphicsResourceIdentifier": "emote_snowy_2026_catplayanim_lsz_asset?emote_snowy_2026_catplayanim_lsz",
+  "lookUpId": "emote_snowy_2026_catplayanim_lsz",
+  "nameResourceIdentifier": "Kitty Flake"
+}

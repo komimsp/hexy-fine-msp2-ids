@@ -1,0 +1,66 @@
+{
+  "created": "2026-08-18T08:28:25",
+  "id": "20642",
+  "modified": "0001-01-01T00:00:00",
+  "tags": [
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "62",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_MOODS",
+          "type": "label"
+        },
+        {
+          "key": "moods",
+          "type": "graphics"
+        }
+      ],
+      "type": "category.animation"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "255",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_MOODS_DRAMATIC",
+          "type": "label"
+        },
+        {
+          "key": "moods",
+          "type": "graphics"
+        }
+      ],
+      "type": "subcategory.animation.62"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "1051",
+      "lookUpId": "TAG_TERRACOTTA_2026",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_TERRACOTTA_2026",
+          "type": "label"
+        },
+        {
+          "type": "graphics"
+        }
+      ],
+      "type": "collection.theme"
+    }
+  ],
+  "additionalData": {
+    "NebulaData": {
+      "Snapshot": "mood_terracotta_2026_vibing_lsz_preview"
+    },
+    "MSP2Data": {
+      "Loop": "false"
+    }
+  },
+  "graphicsResourceIdentifier": "mood_terracotta_2026_vibing_lsz_asset?mood_terracotta_2026_vibing_lsz",
+  "lookUpId": "mood_terracotta_2026_vibing_lsz",
+  "nameResourceIdentifier": "Golden Groove"
+}

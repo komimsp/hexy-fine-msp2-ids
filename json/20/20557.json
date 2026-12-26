@@ -1,0 +1,33 @@
+{
+  "created": "2026-08-06T11:26:10",
+  "id": "20557",
+  "modified": "0001-01-01T00:00:00",
+  "tags": [
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "1047",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_EXPRESSIONS",
+          "type": "label"
+        },
+        {
+          "type": "graphics"
+        }
+      ],
+      "type": "category.animation"
+    }
+  ],
+  "additionalData": {
+    "NebulaData": {
+      "Snapshot": "face_2026_angry_lsz_preview"
+    },
+    "MSP2Data": {
+      "Loop": "false"
+    }
+  },
+  "graphicsResourceIdentifier": "face_2026_angry_lsz_asset?face_2026_angry_lsz",
+  "lookUpId": "face_2026_angry_lsz",
+  "nameResourceIdentifier": "Angry"
+}

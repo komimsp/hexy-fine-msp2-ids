@@ -1,0 +1,50 @@
+{
+  "created": "2026-11-17T15:05:37",
+  "id": "21381",
+  "modified": "0001-01-01T00:00:00",
+  "tags": [
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "174",
+      "lookUpId": "tag_vip_item",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_VIP",
+          "type": "label"
+        },
+        {
+          "key": "vip_item",
+          "type": "graphics"
+        }
+      ],
+      "type": "meta"
+    },
+    {
+      "gameId": "5lxc",
+      "hidden": false,
+      "id": "1047",
+      "resourceIdentifiers": [
+        {
+          "key": "TAG_EXPRESSIONS",
+          "type": "label"
+        },
+        {
+          "type": "graphics"
+        }
+      ],
+      "type": "category.animation"
+    }
+  ],
+  "additionalData": {
+    "NebulaData": {
+      "Snapshot": "face_2026_asleep_lsz_preview"
+    },
+    "MSP2Data": {
+      "Loop": "false"
+    }
+  },
+  "graphicsResourceIdentifier": "face_2026_asleep_lsz_asset?face_2026_asleep_lsz",
+  "lookUpId": "face_2026_asleep_lsz",
+  "nameResourceIdentifier": "Asleep"
+}
